@@ -2,7 +2,8 @@
 
 A business card made from a circuit board. Hold a phone to it and the NFC chip opens a link, and an LED on the card lights up. There's no battery: the chip and the LED both run on power picked up from the phone.
 
-![3D view of the card](images/3d-view.png)
+<img width="1605" height="775" alt="NFC-business-card-PCB" src="https://github.com/user-attachments/assets/d78f0b80-19bd-4248-a677-4b781f614772" />
+
 
 ## How it works
 
