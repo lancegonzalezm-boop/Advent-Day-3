@@ -21,11 +21,13 @@ A business card made from a circuit board. Hold a phone to it and the NFC chip o
 
 ## Schematic
 
-![Schematic in KiCad](images/schematic.png)
+<img width="1088" height="778" alt="Screenshot 2026-12-26 145632" src="https://github.com/user-attachments/assets/8e338d01-b9b4-4935-8987-b362928ccef9" />
+
 
 ## PCB
 
-![PCB layout in KiCad](images/pcb.png)
+<img width="957" height="708" alt="Screenshot 2026-12-26 145626" src="https://github.com/user-attachments/assets/8b0928f0-5939-43bc-866a-e83b27509ae2" />
+
 
 ## Bill of Materials
 
