@@ -14,10 +14,10 @@ A business card made from a circuit board. Hold a phone to it and the NFC chip o
 ## Design choices
 
 - **Two copper layers:** one end of the antenna is inside the loop, so a trace on the front would have to cross the other turns and short them. I used vias to run it underneath on the back.
-- **Angled corners:** [WHY YOU CHOSE THIS SHAPE]
-- **Smaller than a normal business card, about 57 x 40 mm:** [WHY YOU CHOSE THIS SIZE]
-- **No QR code:** [WHY YOU LEFT IT OFF]. That left the middle of the antenna free for my name in large letters.
-- **STEM Atlas logo:** [ONE SENTENCE ON WHAT STEM ATLAS IS AND WHY IT'S ON YOUR CARD]
+- **Angled corners:** This was a simple design and it was meant to include sharper corners and save as much space as possible
+- **Smaller than a normal business card, about 57 x 40 mm:** it is a quick cheap thing to pass out
+- **No QR code:** That left the middle of the antenna free for my name in large letters.
+- **STEM Atlas logo:** A site I made for students to find scholarships
 
 ## Schematic
 
