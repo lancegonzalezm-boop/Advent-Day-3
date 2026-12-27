@@ -18,6 +18,7 @@ A business card made from a circuit board. Hold a phone to it and the NFC chip o
 - **Smaller than a normal business card, about 57 x 40 mm:** it's meant to be quick and cheap to pass out.
 - **No QR code:** That left the middle of the antenna free for my name in large letters.
 - **STEM Atlas logo:** STEM Atlas is a site I made to help students find scholarships.
+- **Earth Stencil:** Stem Atlas's goal is to help students around the globe.
 
 ## Schematic
 
